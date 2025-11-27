@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# FastAPI uploads
+*.pdf
+*.jpg
+*.png
+*.jpeg
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+.DS_Store
+
+# VS Code
+.vscode/
